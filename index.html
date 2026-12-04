@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <link rel="icon" href="#" type="image/png" />
+    <!-- [REVISI - DIUBAH] Judul halaman disesuaikan dengan rebrand -->
+    <title>Alpidev — Ahmad Aldi Alpian | Full Stack Developer</title>
+
+    <!-- [REVISI - BARU] Font rebrand -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <link rel="stylesheet" href="vendors/linericon/style.css" />
+    <link rel="stylesheet" href="css/font-awesome.min.css" />
+    <link rel="stylesheet" href="vendors/owl-carousel/owl.carousel.min.css" />
+    <link rel="stylesheet" href="vendors/lightbox/simpleLightbox.css" />
+    <link rel="stylesheet" href="vendors/nice-select/css/nice-select.css" />
+    <link rel="stylesheet" href="vendors/animate-css/animate.css" />
+    <link rel="stylesheet" href="vendors/flaticon/flaticon.css" />
+
+    <!-- main css -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <!--================Header Menu Area =================-->
+    <!-- [REVISI - DIUBAH] Header disesuaikan dengan desain rebrand -->
+    <header class="header_area rebrand-header">
+      <div class="main_menu" id="mainNav">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+          <div
+            class="container d-flex align-items-center justify-content-between"
+          >
+            <a class="navbar-brand logo_h rebrand-logo" href="index.html">
+              <strong>Alpidev</strong>
+            </a>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-toggle="collapse"
+              data-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+            </button>
+            <div
+              class="collapse navbar-collapse offset"
+              id="navbarSupportedContent"
+            >
+              <ul class="nav navbar-nav menu_nav mx-auto rebrand-nav-list">
+                <li class="nav-item active">
+                  <a class="nav-link" href="#home-section">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#about-section">About</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#project-section">Projects</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#contact-section">Contact</a>
+                </li>
+              </ul>
+              <!-- [REVISI - BARU] Tombol Resume kanan atas -->
+              <div class="rebrand-header-cta">
+                <a
+                  class="btn-resume-outline"
+                  href="pdf/CV_Ahmad_Aldi_Alpian.pdf"
+                  download="pdf/CV_Ahmad_Aldi_Alpian.pdf"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Resume &#8599;
+                </a>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!--================Header Menu Area =================-->
+
+    <!--================Home Banner Area =================-->
+    <!-- [REVISI - DIUBAH] Hero 2 kolom dengan Project Spotlight -->
+    <section class="home_banner_area rebrand-hero" id="home-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-7 mb-5 mb-lg-0">
+            <!-- [REVISI - BARU] Kicker label -->
+            <!-- <p class="hero-kicker">FULL STACK DEVELOPER</p> -->
+            <!-- [REVISI - DIUBAH] Judul utama -->
+            <h1 class="hero-title">
+              Ahmad Aldi<br />
+              <span class="hero-name-accent">Alpian</span
+              ><span class="accent-dot">.</span>
+            </h1>
+            <!-- [REVISI - DIUBAH] Deskripsi singkat -->
+            <p class="hero-subtitle">
+              Full Stack Developer, IT support.<br />
+              Thoughtful digital experiences.
+            </p>
+            <!-- [REVISI - BARU] Tombol CTA -->
+            <div class="hero-actions">
+              <a href="#project-section" class="btn-lime-primary">
+                View projects &#8599;
+              </a>
+              <a href="#about-section" class="btn-dark-secondary"> About me </a>
+            </div>
+            <!-- [REVISI - BARU] Lokasi -->
+            <p class="hero-location">BASED IN PAMULANG - INDONESIA</p>
+          </div>
+
+          <div class="col-lg-5">
+            <!-- [REVISI - DIUBAH v8] Card dihilangkan, ilustrasi kubus diperbesar -->
+            <div class="hero-visual-showcase">
+              <img
+                src="img/banner/hero-cube-clean.png"
+                alt="Ilustrasi Kubus Full Stack Developer"
+                class="hero-cube-enlarged"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--================End Home Banner Area =================-->
+
+    <!--================Welcome Area =================-->
+    <!-- [REVISI - DIUBAH] About Me & My Skills layout 2 kolom bernomor -->
+    <section class="welcome_area p_120 rebrand-about" id="about-section">
+      <div class="container">
+        <div class="row welcome_inner">
+          <div class="col-lg-6 mb-5 mb-lg-0">
+            <div class="welcome_text">
+              <p class="section-index">ABOUT ME</p>
+              <h2 class="about-heading">
+                Building thoughtful digital experiences.<br />
+                focused on user needs.
+              </h2>
+              <p class="about-description pt-3">
+                An IT professional with experience supporting company IT
+                operations, particularly in web application development and IT
+                support. Skilled in troubleshooting, system administration,
+                application maintenance, and providing user training to ensure
+                effective application usage. A fast learner with strong
+                adaptability, eager to contribute to business needs and support
+                the growth of company IT operations.
+              </p>
+              <div class="about-socials">
+                <!-- <a href="#" target="_blank" rel="noopener">Facebook &#8599;</a> -->
+                <a
+                  href="pdf/CV_Ahmad_Aldi_Alpian.pdf"
+                  download="pdf/CV_Ahmad_Aldi_Alpian.pdf"
+                  target="_blank"
+                  class="btn-dark-primary"
+                >
+                  Resume &#8599;
+                </a>
+                <a
+                  href="https://github.com/Alpi-Dev08"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Github &#8599;
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/ahmad-aldi-alpian-3ba8a11a1/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  LinkedIn &#8599;
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="tools_expert">
+              <p class="section-index mb-5">MY SKILLS</p>
+
+              <div class="skills-badges">
+                <span class="badge badge-outline theme-inverse"
+                  >Web Application Development</span
+                >
+                <span class="badge badge-outline theme-inverse"
+                  >IT Support</span
+                >
+                <span class="badge badge-outline theme-inverse"
+                  >Microsoft Office</span
+                >
+                <span class="badge badge-outline theme-inverse"
+                  >System Administration</span
+                >
+                <span class="badge badge-outline theme-inverse"
+                  >Troubleshooting</span
+                >
+                <span class="badge badge-outline theme-inverse"
+                  >Application Testing</span
+                >
+                <span class="badge badge-outline theme-inverse"
+                  >Application Maintenance</span
+                >
+                <span class="badge badge-outline theme-inverse"
+                  >Electronic Medical Records (RME)</span
+                >
+                <span class="badge badge-outline theme-inverse"
+                  >BPJS Integration</span
+                >
+                <span class="badge badge-outline theme-inverse">Laravel</span>
+                <span class="badge badge-outline theme-inverse"
+                  >CodeIgniter</span
+                >
+                <span class="badge badge-outline theme-inverse">API</span>
+                <span class="badge badge-outline theme-inverse">Bootstrap</span>
+                <span class="badge badge-outline theme-inverse"
+                  >Materialize CSS</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--================End Welcome Area =================-->
+
+    <!--================Projects Area =================-->
+    <!-- [REVISI - DIUBAH] Projects 3 kolom 12 item -->
+    <!--================Projects Area =================-->
+    <!--================Projects Area =================-->
+    <section class="projects_area p_120 rebrand-projects" id="project-section">
+      <div class="container">
+        <div
+          class="projects-header d-flex flex-wrap justify-content-between align-items-end"
+        >
+          <div>
+            <p class="section-index">PROJECTS</p>
+            <h2 class="projects-heading">Built with purpose.</h2>
+          </div>
+          <p class="projects-count">12 PROJECTS / WEB APPLICATIONS</p>
+        </div>
+
+        <div class="row">
+          <!-- 01. Web Hosting School Media -->
+          <div class="col-lg-4 col-md-6 mb-5">
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+              class="project-card-link"
+            >
+              <article class="rebrand-project-card">
+                <div class="project-thumb">
+                  <img
+                    src="img/project/hosting-schoolmedia.png"
+                    alt="Web Hosting School Media"
+                  />
+                </div>
+                <div class="project-body">
+                  <div class="project-title-row">
+                    <h3 class="project-title">Web Hosting School Media</h3>
+                    <span class="project-arrow">↗</span>
+                  </div>
+                  <div class="project-desc">
+                    A web application that simplifies web hosting management
+                    specifically for schools, making website activation and
+                    ongoing site maintenance more practical.
+                  </div>
+                  <div class="project-meta-row">
+                    <span class="project-stack">Laravel</span>
+                    <span class="project-index-num">Private / Internal</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+          </div>
+
+          <!-- 02. CMS Web Sekolah School Media -->
+          <div class="col-lg-4 col-md-6 mb-5">
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+              class="project-card-link"
+            >
+              <article class="rebrand-project-card">
+                <div class="project-thumb">
+                  <img
+                    src="img/project/cms-schoolmedia.png"
+                    alt="CMS Web Sekolah School Media"
+                  />
+                </div>
+                <div class="project-body">
+                  <div class="project-title-row">
+                    <h3 class="project-title">CMS Web Sekolah School Media</h3>
+                    <span class="project-arrow">↗</span>
+                  </div>
+                  <div class="project-desc">
+                    A web-based Content Management System (CMS) that helps
+                    schools build, update, and manage their official websites
+                    along with centralized school information storage.
+                  </div>
+                  <div class="project-meta-row">
+                    <span class="project-stack">Laravel</span>
+                    <span class="project-index-num">Private / Internal</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+          </div>
+
+          <!-- 03. SIMK PPNI Tangsel -->
+          <div class="col-lg-4 col-md-6 mb-5">
+            <a
+              href="https://ppnitangsel.org/"
+              target="_blank"
+              rel="noopener"
+              class="project-card-link"
+            >
+              <article class="rebrand-project-card">
+                <div class="project-thumb">
+                  <img
+                    src="img/project/ppni-tangsel.png"
+                    alt="SIMK PPNI Tangsel"
+                  />
+                </div>
+                <div class="project-body">
+                  <div class="project-title-row">
+                    <h3 class="project-title">SIMK PPNI Tangsel</h3>
+                    <span class="project-arrow">↗</span>
+                  </div>
+                  <div class="project-desc">
+                    A web application designed to manage nursing administration
+                    and licensing processes in South Tangerang, including
+                    Registration Certificate (STR) and Practice License (SIP)
+                    applications.
+                  </div>
+                  <div class="project-meta-row">
+                    <span class="project-stack">CodeIgniter</span>
+                    <span class="project-index-num">ppnitangsel.org</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+          </div>
+
+          <!-- 04. Rumah Panci CV Limas Mandiri -->
+          <div class="col-lg-4 col-md-6 mb-5">
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+              class="project-card-link"
+            >
+              <article class="rebrand-project-card">
+                <div class="project-thumb">
+                  <img
+                    src="img/project/masnumi.PNG"
+                    alt="Rumah Panci CV Limas Mandiri"
+                  />
+                </div>
+                <div class="project-body">
+                  <div class="project-title-row">
+                    <h3 class="project-title">Rumah Panci CV Limas Mandiri</h3>
+                    <span class="project-arrow">↗</span>
+                  </div>
+                  <div class="project-desc">
+                    A web-based inventory management application for CV Limas
+                    Mandiri to track incoming and outgoing stock flows and
+                    support centralized stock opname across 8 branches.
+                  </div>
+                  <div class="project-meta-row">
+                    <span class="project-stack">PHP Native</span>
+                    <span class="project-index-num">Private / Internal</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+          </div>
+
+          <!-- 05. SICAKKEP RSU Tangsel -->
+          <div class="col-lg-4 col-md-6 mb-5">
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+              class="project-card-link"
+            >
+              <article class="rebrand-project-card">
+                <div class="project-thumb">
+                  <img
+                    src="img/project/sicakkep.PNG"
+                    alt="SICAKKEP RSU Tangsel"
+                  />
+                </div>
+                <div class="project-body">
+                  <div class="project-title-row">
+                    <h3 class="project-title">SICAKKEP RSU Tangsel</h3>
+                    <span class="project-arrow">↗</span>
+                  </div>
+                  <div class="project-desc">
+                    A web application built for South Tangerang Regional General
+                    Hospital (RSU Tangsel) to help doctors and nurses compile
+                    and manage Electronic Medical Records (EMR) in a more
+                    structured manner.
+                  </div>
+                  <div class="project-meta-row">
+                    <span class="project-stack">PHP Native</span>
+                    <span class="project-index-num">Private / Internal</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+          </div>
+
+          <!-- 06. Yikimuawanah Villa Dago -->
+          <div class="col-lg-4 col-md-6 mb-5">
+            <a
+              href="https://yiki-muawanah.org/"
+              target="_blank"
+              rel="noopener"
+              class="project-card-link"
+            >
+              <article class="rebrand-project-card">
+                <div class="project-thumb">
+                  <img
+                    src="img/project/yiki.PNG"
+                    alt="Yikimuawanah Villa Dago"
+                  />
+                </div>
+                <div class="project-body">
+                  <div class="project-title-row">
+                    <h3 class="project-title">Yikimuawanah Villa Dago</h3>
+                    <span class="project-arrow">↗</span>
+                  </div>
+                  <div class="project-desc">
+                    A neighborhood population administration web application for
+                    RT/RW community administrators to manage resident records,
+                    track dues, and generate official certificates such as
+                    birth, relocation, and death letters.
+                  </div>
+                  <div class="project-meta-row">
+                    <span class="project-stack">CodeIgniter</span>
+                    <span class="project-index-num">yiki-muawanah.org</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+          </div>
+
+          <!-- 07. Company Profile Eltebe Corp -->
+          <div class="col-lg-4 col-md-6 mb-5">
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+              class="project-card-link"
+            >
+              <article class="rebrand-project-card">
+                <div class="project-thumb">
+                  <img
+                    src="img/project/eltebe.PNG"
+                    alt="Company Profile Eltebe Corp"
+                  />
+                </div>
+                <div class="project-body">
+                  <div class="project-title-row">
+                    <h3 class="project-title">Company Profile Eltebe Corp</h3>
+                    <span class="project-arrow">↗</span>
+                  </div>
+                  <div class="project-desc">
+                    A CMS-powered corporate profile website for Eltebe Corp that
+                    enables management to independently update company news,
+                    services, and corporate information.
+                  </div>
+                  <div class="project-meta-row">
+                    <span class="project-stack">PHP Native</span>
+                    <span class="project-index-num">Private / Internal</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+          </div>
+
+          <!-- 08. Panseracademy -->
+          <div class="col-lg-4 col-md-6 mb-5">
+            <a
+              href="https://panseracademy.co.id/login"
+              target="_blank"
+              rel="noopener"
+              class="project-card-link"
+            >
+              <article class="rebrand-project-card">
+                <div class="project-thumb">
+                  <img
+                    src="img/project/panseracademy.PNG"
+                    alt="Panseracademy"
+                  />
+                </div>
+                <div class="project-body">
+                  <div class="project-title-row">
+                    <h3 class="project-title">Panseracademy</h3>
+                    <span class="project-arrow">↗</span>
+                  </div>
+                  <div class="project-desc">
+                    A Multi-Level Marketing (MLM) web application built to
+                    support network structure management, membership tracking,
+                    and user transaction workflows.
+                  </div>
+                  <div class="project-meta-row">
+                    <span class="project-stack">CodeIgniter</span>
+                    <span class="project-index-num">panseracademy.co.id</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+          </div>
+
+          <!-- 09. Copysignal -->
+          <div class="col-lg-4 col-md-6 mb-5">
+            <a
+              href="http://copysignal.io/"
+              target="_blank"
+              rel="noopener"
+              class="project-card-link"
+            >
+              <article class="rebrand-project-card">
+                <div class="project-thumb">
+                  <img src="img/project/copysignal.PNG" alt="Copysignal" />
+                </div>
+                <div class="project-body">
+                  <div class="project-title-row">
+                    <h3 class="project-title">Copysignal</h3>
+                    <span class="project-arrow">↗</span>
+                  </div>
+                  <div class="project-desc">
+                    A Multi-Level Marketing (MLM) web application designed to
+                    manage partner data, network activities, and affiliate/MLM
+                    program operations.
+                  </div>
+                  <div class="project-meta-row">
+                    <span class="project-stack">CodeIgniter</span>
+                    <span class="project-index-num">copysignal.io</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+          </div>
+
+          <!-- 10. ZIS Alhasanah -->
+          <div class="col-lg-4 col-md-6 mb-5">
+            <a
+              href="https://www.zis-alhasanah.com/"
+              target="_blank"
+              rel="noopener"
+              class="project-card-link"
+            >
+              <article class="rebrand-project-card">
+                <div class="project-thumb">
+                  <img src="img/project/alhasanah.png" alt="ZIS Alhasanah" />
+                </div>
+                <div class="project-body">
+                  <div class="project-title-row">
+                    <h3 class="project-title">ZIS Alhasanah</h3>
+                    <span class="project-arrow">↗</span>
+                  </div>
+                  <div class="project-desc">
+                    A Zakat, Infaq, and Sadaqah (ZIS) management web application
+                    for recording fund collections, managing beneficiary
+                    (mustahik) data, and documenting fund distributions.
+                  </div>
+                  <div class="project-meta-row">
+                    <span class="project-stack">Laravel</span>
+                    <span class="project-index-num">zis-alhasanah.com</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+          </div>
+
+          <!-- 11. Sertifikasi Apps -->
+          <div class="col-lg-4 col-md-6 mb-5">
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+              class="project-card-link"
+            >
+              <article class="rebrand-project-card">
+                <div class="project-thumb">
+                  <img
+                    src="img/project/sertifikasi.png"
+                    alt="Sertifikasi Apps"
+                  />
+                </div>
+                <div class="project-body">
+                  <div class="project-title-row">
+                    <h3 class="project-title">Sertifikasi Apps</h3>
+                    <span class="project-arrow">↗</span>
+                  </div>
+                  <div class="project-desc">
+                    A web application that streamlines the creation, management,
+                    and issuance of digital certificates as well as
+                    certification participant administration.
+                  </div>
+                  <div class="project-meta-row">
+                    <span class="project-stack">Laravel</span>
+                    <span class="project-index-num">Private / Internal</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+          </div>
+
+          <!-- 12. Klinik Satriabudi Dharma Medika -->
+          <div class="col-lg-4 col-md-6 mb-5">
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+              class="project-card-link"
+            >
+              <article class="rebrand-project-card">
+                <div class="project-thumb">
+                  <img
+                    src="img/project/klinik.png"
+                    alt="Klinik Satriabudi Dharma Medika"
+                  />
+                </div>
+                <div class="project-body">
+                  <div class="project-title-row">
+                    <h3 class="project-title">
+                      Klinik Satriabudi Dharma Medika
+                    </h3>
+                    <span class="project-arrow">↗</span>
+                  </div>
+                  <div class="project-desc">
+                    A clinic management web application that supports Electronic
+                    Medical Records (EMR) administration and patient medical
+                    service documentation.
+                  </div>
+                  <div class="project-meta-row">
+                    <span class="project-stack">Laravel</span>
+                    <span class="project-index-num">Private / Internal</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--================End Projects Area =================-->
+
+    <!--================Contact Area =================-->
+    <!-- [REVISI - DIUBAH] Contact section disesuaikan dengan desain rebrand -->
+    <section class="contact_area p_120 rebrand-contact" id="contact-section">
+      <div class="container">
+        <div class="row align-items-start">
+          <div class="col-lg-6 mb-5 mb-lg-0">
+            <p class="section-index contact-index">CONTACT</p>
+            <h2 class="contact-heading">
+              Let&rsquo;s build<br />
+              something useful.
+            </h2>
+            <a href="mailto:ahmadaldialvian@gmail.com" class="btn-lime-primary">
+              Get in touch &#8599;
+            </a>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="contact-detail-item">
+              <span class="contact-label">EMAIL</span>
+              <a
+                href="mailto:ahmadaldialvian@gmail.com"
+                class="contact-value-email"
+              >
+                ahmadaldialvian@gmail.com
+              </a>
+            </div>
+
+            <div class="contact-detail-item">
+              <span class="contact-label">PHONE</span>
+              <a href="tel:+6288297542996" class="contact-value-phone">
+                0882 9754 2996
+              </a>
+            </div>
+
+            <div class="contact-detail-item border-0 pb-0 mb-0">
+              <span class="contact-label">LOCATION</span>
+              <p class="contact-value-location mb-0">
+                Based In Pamulang, Indonesia
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--================End Contact Area =================-->
+
+    <!--================Footer Area =================-->
+    <!-- [REVISI - DIUBAH] Footer bar disesuaikan dengan desain rebrand -->
+    <footer class="footer_area rebrand-footer">
+      <div class="container">
+        <div
+          class="footer_inner footer-bar d-flex justify-content-center align-items-center"
+        >
+          <p class="footer-copy mb-0">
+            &copy; Copyright
+            <script>
+              document.write(new Date().getFullYear());
+            </script>
+          </p>
+        </div>
+      </div>
+    </footer>
+    <!--================End Footer Area =================-->
+
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="js/jquery-3.2.1.min.js"></script>
+    <script src="js/popper.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/stellar.js"></script>
+    <script src="vendors/lightbox/simpleLightbox.min.js"></script>
+    <script src="vendors/nice-select/js/jquery.nice-select.min.js"></script>
+    <script src="vendors/isotope/imagesloaded.pkgd.min.js"></script>
+    <script src="vendors/isotope/isotope-min.js"></script>
+    <script src="vendors/owl-carousel/owl.carousel.min.js"></script>
+    <script src="js/jquery.ajaxchimp.min.js"></script>
+    <script src="vendors/counter-up/jquery.waypoints.min.js"></script>
+    <script src="vendors/counter-up/jquery.counterup.min.js"></script>
+    <script src="js/mail-script.js"></script>
+    <!--gmaps Js-->
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCjCGmQ0Uq4exrzdcL6rvxywDDOvfAu6eE"></script>
+    <script src="js/gmaps.min.js"></script>
+    <script src="js/theme.js"></script>
+  </body>
+</html>
