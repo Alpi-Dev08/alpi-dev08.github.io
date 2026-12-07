@@ -4076,7 +4076,6 @@ html {
   display: block;
   color: inherit;
   text-decoration: none;
-  height: 100%;
 }
 
 .rebrand-project-card {
@@ -4131,18 +4130,25 @@ html {
   margin-bottom: 0;
 }
 
+.project-title-anchor,
+.project-title-anchor:hover,
+.project-title-anchor:focus {
+  color: inherit;
+  text-decoration: none;
+}
+
 .project-arrow {
   font-size: 15px;
   color: #5f6368;
   flex-shrink: 0;
+  text-decoration: none;
 }
 
-.rebrand-project-card .project-desc,
-.project-card-link:link .rebrand-project-card .project-desc,
-.project-card-link:visited .rebrand-project-card .project-desc,
-.project-card-link:hover .rebrand-project-card .project-desc,
-.project-card-link:active .rebrand-project-card .project-desc,
-.project-card-link:focus .rebrand-project-card .project-desc {
+.project-arrow:hover {
+  color: var(--text-dark);
+}
+
+.rebrand-project-card .project-desc {
   font-size: 12px;
   line-height: 1.55;
   color: #5f6368;
@@ -4160,9 +4166,197 @@ html {
   margin-top: auto;
 }
 
-.project-index-num {
+/* [REVISI - BARU] Tombol Detail pada Card Project */
+.btn-project-detail {
   font-family: var(--font-mono-label);
   font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-dark);
+  background: #f3f4f6;
+  border: 1px solid var(--border-light);
+  border-radius: 5px;
+  padding: 5px 12px;
+  line-height: 1.3;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.btn-project-detail:hover,
+.btn-project-detail:focus {
+  background: var(--accent-lime);
+  border-color: var(--accent-lime);
+  color: var(--bg-dark);
+  outline: none;
+}
+
+/* [REVISI - BARU] Modal Detail Project */
+.project-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(6, 6, 8, 0.78);
+  backdrop-filter: blur(5px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 9999;
+}
+
+.project-modal-backdrop.is-open {
+  display: flex;
+}
+
+.project-modal-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 620px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--bg-light);
+  color: var(--text-dark);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  animation: projectModalIn 0.2s ease-out;
+}
+
+@keyframes projectModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.project-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(6, 6, 8, 0.85);
+  color: var(--text-light);
+  font-size: 20px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.project-modal-close:hover {
+  background: var(--accent-lime);
+  color: var(--bg-dark);
+  border-color: var(--accent-lime);
+}
+
+.project-modal-media {
+  background: #f3f4f6;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.project-modal-media img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.project-modal-content {
+  padding: 22px 24px 24px;
+}
+
+.project-modal-meta {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.project-modal-stack {
+  font-family: var(--font-mono-label);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-dark);
+  background: var(--accent-lime);
+  padding: 2px 7px;
+  border-radius: 4px;
+  line-height: 1.3;
+}
+
+.project-modal-status {
+  font-family: var(--font-mono-label);
+  font-size: 10px;
+  font-weight: 500;
+  color: #5f6368;
+  background: #f3f4f6;
+  border: 1px solid var(--border-light);
+  padding: 2px 7px;
+  border-radius: 4px;
+  line-height: 1.3;
+}
+
+.project-modal-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+}
+
+.project-modal-desc {
+  margin-bottom: 18px;
+}
+
+.project-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  align-items: center;
+  padding-top: 14px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.project-modal-actions .btn-lime-primary {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 7px 13px;
+  border-radius: 5px;
+  line-height: 1.2;
+  gap: 5px;
+}
+
+.project-modal-actions .btn-dark-secondary {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 7px 13px;
+  border-radius: 5px;
+  line-height: 1.2;
+  background: var(--bg-light);
+  color: var(--text-dark);
+  border-color: var(--border-light);
+  cursor: pointer;
+}
+
+.project-modal-actions .btn-dark-secondary:hover {
+  border-color: #c7cdd4;
+  background: #f8f9fa;
+  color: var(--text-dark);
 }
 
 /* [REVISI - DIUBAH] Contact & Footer Rebrand */
